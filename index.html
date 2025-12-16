@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table Generator</title>
+    <link rel="stylesheet" href="./code.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔢 Multiplication Table Generator</h1>
+        <p>Enter the number you want the table for.....</p>
+
+        <div class="input-group">
+            <label for="tableNumber">Table Number:</label>
+            <input type="number" id="tableNumber" placeholder="e.g., 7" value="7" min="1">
+        </div>
+
+        <div class="input-group">
+            <label for="limit">Limit:</label>
+            <input type="number" id="limit" placeholder="e.g., 10" value="10" min="1">
+        </div>
+
+        <button onclick="generateTable()">Generate Table</button>
+
+        <div id="result" class="result-box">
+            </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

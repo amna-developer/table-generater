@@ -1,0 +1,98 @@
+/*
+ * An interesting background using a subtle gradient and pattern.
+ * Feel free to replace this with any background image or color you like!
+ */
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #87e2ee; /* Light cyan background color */
+    /* Subtle geometric pattern overlay for interest */
+     background-size: 20px 20px;
+}
+
+.container {
+    background-color: #ffffff; /* White card background */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #00796b; /* Dark cyan color for the title */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #546e7a;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+    color: #37474f;
+    margin-right: 15px;
+}
+
+input[type="number"] {
+    padding: 10px;
+    border: 2px solid #b2dfdb;
+    border-radius: 6px;
+    flex-grow: 1; /* Allows the input to take available space */
+    width: 50%;
+}
+
+button {
+    background-color: #00bcd4; /* Brighter cyan button color */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0097a7; /* Darker on hover */
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 15px;
+    border: 1px dashed #4db6ac;
+    border-radius: 6px;
+    text-align: left;
+    min-height: 50px; /* Ensures the box is visible even when empty */
+    background-color: #f7feff; /* Very light background for results */
+}
+
+/* Styling for the actual table lines */
+.result-box p {
+    margin: 5px 0;
+    padding: 5px;
+    border-bottom: 1px dotted #e0e0e0;
+    color: #37474f;
+    font-family: 'Consolas', 'Courier New', monospace; /* Monospaced font for clean alignment */
+    font-size: 18px;
+}
+
+.result-box p:last-child {
+    border-bottom: none;
+}
